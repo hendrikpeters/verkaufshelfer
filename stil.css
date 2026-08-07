@@ -1,0 +1,105 @@
+/* Bewusst ohne externe Schriften, Bilder oder Skripte.
+   Jede eingebettete Fremdressource (etwa Google Fonts) würde beim Aufruf die
+   IP-Adresse des Besuchers an einen Dritten übertragen. Genau das macht sonst
+   eine lange Datenschutzerklärung nötig, und genau deshalb steht hier
+   ausschließlich, was mit der Seite selbst ausgeliefert wird. */
+
+:root {
+  color-scheme: light dark;
+  --text: #1a1a1a;
+  --hintergrund: #ffffff;
+  --gedaempft: #5a5a5a;
+  --linie: #d8d8d8;
+  --akzent: #1c4f9c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8e8e8;
+    --hintergrund: #16181c;
+    --gedaempft: #9aa0a8;
+    --linie: #33373d;
+    --akzent: #7aa6f0;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1.25rem 4rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--hintergrund);
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.7rem;
+  line-height: 1.25;
+  margin: 0 0 0.4rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 2.2rem 0 0.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--linie);
+}
+
+h2:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+a {
+  color: var(--akzent);
+}
+
+address {
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+.gedaempft {
+  color: var(--gedaempft);
+  font-size: 0.92rem;
+}
+
+nav {
+  margin-bottom: 2.5rem;
+  font-size: 0.95rem;
+}
+
+nav a {
+  margin-right: 1rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--linie);
+  color: var(--gedaempft);
+  font-size: 0.92rem;
+}
