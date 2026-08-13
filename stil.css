@@ -82,6 +82,18 @@ address {
   margin-bottom: 1rem;
 }
 
+/* Das Muster-Widerrufsformular. Es steht abgesetzt, weil es kein erklärender
+   Text ist, sondern ein Formular zum Abschreiben oder Ausdrucken. */
+blockquote {
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--linie);
+}
+
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+
 .gedaempft {
   color: var(--gedaempft);
   font-size: 0.92rem;
